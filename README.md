@@ -52,9 +52,6 @@ DevTrack works as an installable app on any device — no app store needed.
 | State | TanStack Query |
 | Deployment | Vercel |
 
-## Contributing
-
-Got ideas? Found a bug? Feel free to open an issue or submit a PR.
 
 ```bash
 git clone https://github.com/codeafridi/DEVTRACK.git

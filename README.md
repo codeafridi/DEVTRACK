@@ -5,6 +5,7 @@
 Track your skills, projects, coding hours, GitHub activity, and streaks — all in one dashboard.
 
 [**Start using DevTrack →**](https://www.devtrack.site)
+not running project rn
 
 ---
 
